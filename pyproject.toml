@@ -1,0 +1,10 @@
+[project]
+name = "ncm2m4a"
+version = "0.1.0"
+description = "Convert NetEase Cloud Music NCM files to lossless ALAC M4A for Apple Music on macOS."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["mutagen>=1.47,<2"]
+
+[tool.uv]
+package = false
